@@ -1,8 +1,8 @@
-![talos_banner_image](https://cdn.voie.net/talos/images/banner.png)
+![azina_banner_image](https://cdn.voie.net/talos/images/banner.png)
 
 <div align="center">
   
-# Talos
+# Azina
 
 **Web analytics that shows who is on your site right now, where they came from, and what they did.**
 
@@ -10,9 +10,9 @@
 
 ---
 
-## What is Talos?
+## What is Azina?
 
-Talos is a web analytics platform for the sites and apps you run. You add each site as a **realm**. Talos then follows visits as they happen, so you see live traffic as it arrives instead of waiting for a daily report.
+Azina is a web analytics platform for the sites and apps you run. You add each site as a **realm**. Azina then follows visits as they happen, so you see live traffic as it arrives instead of waiting for a daily report.
 
 ## Features
 
@@ -23,13 +23,6 @@ Talos is a web analytics platform for the sites and apps you run. You add each s
 - **Weekly summary.** Sessions, average time on site and how often visitors return, each compared with the week before.
 - **All your sites in one place.** One dashboard covers every realm you own, and each realm has its own detailed page.
 - **Private by account.** Each account sees only its own realms and their visitors.
-
-## Projects
-
-| Repository | What it is |
-| --- | --- |
-| `voie-analytics-api` | The server. It collects visits and serves the numbers. |
-| `voie-analytics-web` | The dashboard where you manage realms and read the numbers. |
 
 ## Built with
 
