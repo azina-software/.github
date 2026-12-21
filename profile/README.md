@@ -1,4 +1,4 @@
-![azina_banner_image](https://cdn.voie.net/talos/images/banner.png)
+![azina_banner_image](https://cdn.voie.net/azina/images/banner.png)
 
 <div align="center">
   
