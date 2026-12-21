@@ -23,7 +23,3 @@ Azina is a web analytics platform for the sites and apps you run. You add each s
 - **Weekly summary.** Sessions, average time on site and how often visitors return, each compared with the week before.
 - **All your sites in one place.** One dashboard covers every realm you own, and each realm has its own detailed page.
 - **Private by account.** Each account sees only its own realms and their visitors.
-
-## Built with
-
-TypeScript · Fastify · PostgreSQL · Prisma · Next.js · React · Tailwind CSS
