@@ -1,14 +1,7 @@
 ![azina_banner_image](https://cdn.voie.net/azina/images/banner.png)
-
-<div align="center">
-  
 # Azina
 
-**Web analytics that shows who is on your site right now, where they came from, and what they did.**
-
-</div>
-
----
+Web analytics that shows who is on your site right now, where they came from, and what they did.
 
 ## What is Azina?
 
